@@ -1,0 +1,11 @@
+CREATE OR REPLACE PROCEDURE UPDATE_EMP
+IS
+BEGIN
+    UPDATE EMP
+    SET BASICSAL = BASICSAL + 1000;
+
+    COMMIT;
+
+    DBMS_OUTPUT.PUT_LINE('Employee salary updated successfully');
+END;
+/
